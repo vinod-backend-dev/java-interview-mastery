@@ -21,3 +21,7 @@ Master Java Streams through 150 interview-focused problems.
 ## Progress
 
 105 / 105 Solved
+
+## Quick revision
+
+- [Java 8 Streams interview quick recap](docs/java-8-streams-quick-recap.md) — one-line answers, sample input setup, and copy-ready coding patterns.
